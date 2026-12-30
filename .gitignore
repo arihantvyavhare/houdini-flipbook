@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.pyo
+previs/
+.flipbook_staging/
+*.hipnc.bak
+backup/
