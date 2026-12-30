@@ -1,0 +1,122 @@
+{
+  "passed": true,
+  "timestamp": "2026-12-31T02:47:48+0530",
+  "houdini_bin": "C:\\PROGRA~1\\SIDEEF~1\\HOUDIN~1.466\\bin",
+  "checks": {
+    "1_hython_hip_scene": {
+      "passed": true,
+      "elapsed_s": 5.184,
+      "hip_path": "C:\\antigravity_test\\hip\\test_scene.hipnc",
+      "hip_size_bytes": 58616,
+      "fps": 24.0,
+      "start": 1.0,
+      "end": 15.0,
+      "has_sphere": true,
+      "has_cam": true
+    },
+    "2_happrentice_flipbook": {
+      "passed": true,
+      "elapsed_s": 23.54,
+      "returncode": 0,
+      "houdini_pid": 19256,
+      "frame_count": 15,
+      "frames": [
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0001.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0002.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0003.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0004.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0005.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0006.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0007.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0008.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0009.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0010.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0011.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0012.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0013.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0014.jpg",
+        "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\happrentice_jpgs\\frame.0015.jpg"
+      ],
+      "mplay_calls": [
+        false
+      ],
+      "mplay_disabled": true,
+      "new_mplay_pids": [],
+      "min_frame_bytes": 165497,
+      "max_frame_bytes": 178553,
+      "peak_ram_bytes": 2523836416,
+      "peak_ram_mib": 2406.92,
+      "peak_ram_gb": 2.3505
+    },
+    "3_ffmpeg_encode": {
+      "passed": true,
+      "elapsed_s": 0.45,
+      "ffmpeg_exe": "C:\\PROGRA~1\\SIDEEF~1\\HOUDIN~1.466\\bin\\hffmpeg.exe",
+      "ffprobe_exe": "C:\\PROGRA~1\\SIDEEF~1\\HOUDIN~1.466\\bin\\hffprobe.exe",
+      "encoder": "libopenh264",
+      "warnings": [],
+      "normal_path": {
+        "mp4": "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\normal_out\\flipbook.mp4",
+        "size_bytes": 68728,
+        "progress_frames": [
+          15
+        ],
+        "probe": {
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "width": 1280,
+          "height": 720,
+          "frame_count": 15,
+          "duration_s": 0.625,
+          "r_frame_rate": "24/1",
+          "format_size": 68728
+        }
+      },
+      "spaced_path": {
+        "mp4": "C:\\Users\\ariha\\AppData\\Local\\Temp\\goal_e2e_fqrszewb\\mp4 output with spaces\\my flipbook clip.mp4",
+        "size_bytes": 68728,
+        "progress_frames": [
+          15
+        ],
+        "probe": {
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "width": 1280,
+          "height": 720,
+          "frame_count": 15,
+          "duration_s": 0.625,
+          "r_frame_rate": "24/1",
+          "format_size": 68728
+        }
+      }
+    },
+    "4_player_ui_offscreen": {
+      "passed": true,
+      "elapsed_s": 0.136,
+      "qt_binding": "hutil.Qt",
+      "decoded_dims": [
+        1280,
+        720
+      ],
+      "scrub_label": "F15 (15/15)",
+      "zoom_anchor_drift_px": [
+        0.0,
+        0.0
+      ],
+      "cache_bytes_used": 14745600,
+      "cache_max_bytes": 536870912
+    },
+    "5_peak_ram": {
+      "passed": true,
+      "limit_gb": 7.0,
+      "runner_peak_bytes": 532860928,
+      "runner_peak_mib": 508.18,
+      "runner_peak_gb": 0.4963,
+      "happrentice_peak_bytes": 2523836416,
+      "happrentice_peak_mib": 2406.92,
+      "happrentice_peak_gb": 2.3505
+    }
+  },
+  "errors": [],
+  "elapsed_s": 29.431
+}

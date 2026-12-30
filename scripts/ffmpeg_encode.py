@@ -339,6 +339,8 @@ def build_encode_command(
             "pad=ceil(iw/2)*2:ceil(ih/2)*2",
             "-pix_fmt",
             "yuv420p",
+            "-color_range",
+            "tv",
             "-movflags",
             "+faststart",
             output_str,
